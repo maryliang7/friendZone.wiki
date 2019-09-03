@@ -9,7 +9,7 @@
                 firstName: "Mavin",
                 lastName: "Loch",
                 gender: "male",
-                email: "real_email@appacademy.com",
+                email: "real_email@appacademy.com",la
                 profilePhoto: "",
                 coverPhoto: "",
                 education: "App Academy",
@@ -37,6 +37,7 @@
                 id: 1,
                 body: "first comment!!!"
                 authorId: 2,
+                postId: 56,
                 parentId: null,
                 childIds: [13, 19],
                 likeIds: [44, 16, 7]
@@ -44,16 +45,18 @@
         },
         likes: {
             1: {
+                id: 1,
                 userId: 36,
                 postId: null,
                 commentId: 3,
-                type: "Love"
+                reaction: "Love"
             }
             2: {
+                id: 2,
                 userId: 72,
                 postId: 337,
                 commentId: null,
-                type: "Haha"
+                reaction: "Haha"
             }
         }
     },
