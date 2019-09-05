@@ -32,13 +32,13 @@ friendZone is a Facebook clone, a social media site that allows users to connect
 # Bonus Features
 ***
 ## 8. Likes
-** Users can react to their friend's posts and comments
-** Reactions include laughing, loving, liking, angry, sad
+* Users can react to their friend's posts and comments
+* Reactions include laughing, loving, liking, angry, sad
 
 ## 9. Comments on Comments
-** Users are able to reply to a comment from a post 
+* Users are able to reply to a comment from a post 
 
 ## 10. Pictures/Albums
-** Users are able to upload photo content onto their profile
-** Posts can include pictures
+* Users are able to upload photo content onto their profile
+* Posts can include pictures
 
