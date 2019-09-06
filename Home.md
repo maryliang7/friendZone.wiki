@@ -5,3 +5,4 @@ Welcome to the friendZone wiki!
 * [Schema](https://github.com/maryliang7/friendZone/wiki/Schema)
 * [Sample State](https://github.com/maryliang7/friendZone/wiki/Sample-State)
 * [MVP Check List](https://github.com/maryliang7/friendZone/wiki/MVP)
+* [Frontend Routes](https://github.com/maryliang7/friendZone/wiki/Frontend-Routes)
