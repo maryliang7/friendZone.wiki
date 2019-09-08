@@ -34,7 +34,7 @@
 | Column Name | Data Type |             Details            |
 |:-----------:|:---------:|:------------------------------:|
 |     `id`    |  integer  | not null, primary key, indexed |
-|    `body`   |    text   |                                |
+|    `body`   |    text   |            not null            |
 | `author_id` |  integer  |        not null, indexed       |
 | `parent_id` |  integer  |             indexed            |
 |  `post_id`  |  integer  |             indexed            |
@@ -50,7 +50,7 @@
 |   `user_id`  |  integer  |        not null, indexed       |
 |   `post_id`  |  integer  |             indexed            |
 | `comment_id` |  integer  |             indexed            |
-|  `reaction`  |  string   |            not null            |
+|  `reaction`  |   tuple   |            not null            |
 
 * `post_id` references `posts`
 * `comment_id` references `comments`
