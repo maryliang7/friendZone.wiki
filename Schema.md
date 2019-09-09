@@ -56,7 +56,7 @@
 * `comment_id` references `comments`
 * `user_id` references `users`
 
-## **`friends`**
+## **`friendships`**
 |  Column Name  | Data Type |             Details            |
 |:-------------:|:---------:|:------------------------------:|
 |      `id`     |  integer  | not null, primary key, indexed |
@@ -66,3 +66,5 @@
 
 * `sender_id` and `receiver_id` references `users`
 * Provides the association between two people as friends
+
+## **`friend requests`**
