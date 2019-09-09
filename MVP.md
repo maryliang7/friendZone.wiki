@@ -2,32 +2,31 @@ friendZone is a Facebook clone, a social media site that allows users to connect
 
 # Primary Features
 ***
+## 1. Hosting on Heroku
 
-## 1. New account creation, login, and guest/demo login
+## 2. New account creation, login, and guest/demo login
 * Users are able to create their own profile and login to their account
 * Demo login provided for quick access of website features 
 
-## 2. Production README (NB: check out the sample production README)
-
-## 3. Hosting on Heroku
-
-## 4. Profiles
+## 3. Profiles
 * Users will have their own profiles where they can view their posts and information
 * Friends will be able to view their friend's profiles
 * Friends are able to comment and post on each other's profile(wall)
 
-## 5. Friending
+## 4. Friending
 * Users are able to befriend other users
 * Allows them to comment and like their posts and view their profile
 
-## 6. Comments/posting on each others’ walls
+## 5. Comments/posting on each others’ walls
 * Users are able to post photos or comments on their friend's wall
 * Posts are made public to any friend viewing the profile
 
-## 7. News Feed
+## 6. News Feed
 * Users have a newsfeed that shows posts and content made by people on their friend's list
 * Users can comment and like posts from news feed
 * News feed can be ordered by popularity of post or chronological order
+
+## 7. Production README (NB: check out the sample production README)
 
 # Bonus Features
 ***
