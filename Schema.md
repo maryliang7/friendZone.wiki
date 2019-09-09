@@ -50,7 +50,7 @@
 |   `user_id`  |  integer  |        not null, indexed       |
 |   `post_id`  |  integer  |             indexed            |
 | `comment_id` |  integer  |             indexed            |
-|  `reaction`  |   tuple   |            not null            |
+|  `reaction`  |  string   |            not null            |
 
 * `post_id` references `posts`
 * `comment_id` references `comments`
