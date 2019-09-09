@@ -25,6 +25,5 @@
 
 ### **`likes`**
 * `POST /api/posts/:post_id/likes` - like a post
-* `DELETE /api/posts/:post_id/likes` - unlike a post
 * `POST /api/comments/:comment_id/likes` - like a comment
-* `DELETE /api/comments/:comment_id/likes` - unlike a comment
+* `DELETE /api/likes/:id` - unlike a post/comment
