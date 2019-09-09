@@ -11,7 +11,7 @@
 | `session_token` |   string  |        not null, unique        |
 |   `education`   |   string  |                                |
 |    `location`   |   string  |                                |
-|    `birthday`   |  datetime |            not null            |
+|    `birthday`   |  datetime |                                |
 |     `gender`    |   string  |            not null            |
 |    `about_me`   |    text   |                                |
 
@@ -66,5 +66,6 @@
 
 * `sender_id` and `receiver_id` references `users`
 * Provides the association between two people as friends
+* unique index on `sender_id` and `receiver_id`
 
 ## **`friend requests`**
