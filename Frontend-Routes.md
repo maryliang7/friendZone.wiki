@@ -13,14 +13,14 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:user_id/`
+* `/users/:userId/`
   * `ProfileComponent`
      * `PostForm`
      * `CommentForm`
      * `PostIndex`
-* `/post/:post_id/edit`
+* `/post/:postId/edit`
   * `PostForm`
-* `/users/:user_id/friends`
+* `/users/:userId/friends`
   * `FriendsComponent`
 
 
