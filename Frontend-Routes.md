@@ -15,9 +15,9 @@
   * `SessionForm`
 * `/users/:user_id/`
   * `ProfileComponent`
-  * `PostForm`
-  * `CommentForm`
-  * `PostIndex`
+     * `PostForm`
+     * `CommentForm`
+     * `PostIndex`
 * `/post/:post_id/edit`
   * `PostForm`
 * `/users/:user_id/photos`
