@@ -19,7 +19,6 @@
 * `DELETE /api/posts/:post_id` - delete a post
 
 ### **`comments`**
-* `GET /api/comments` - returns filtered comments
 * `POST /api/comments` - create a new comment
 * `PATCH /api/comments/:comment_id` - edit a comment
 * `DELETE /api/comments/:comment_id` - delete a comment
