@@ -1,5 +1,7 @@
 Welcome to the friendZone wiki!
 
+[friendZone Demo](https://friendzone-io.herokuapp.com/)
+
 ## friendZone Design Documents
 
 * [Schema](https://github.com/maryliang7/friendZone/wiki/Schema)
