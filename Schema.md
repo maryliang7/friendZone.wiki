@@ -60,12 +60,20 @@
 |  Column Name  | Data Type |             Details            |
 |:-------------:|:---------:|:------------------------------:|
 |      `id`     |  integer  | not null, primary key, indexed |
-|  `sender_id`  |  integer  |      not null, foreign key     |
-| `receiver_id` |  integer  |      not null, foreign key     |
-|   `accepted`  |  boolean  |   not null, `default: false`   |
+| `friend1_id`  |  integer  |      not null, foreign key     |
+| `friend2_id`  |  integer  |      not null, foreign key     |
 
-* `sender_id` and `receiver_id` references `users`
+
+* `friend1_id` and `friend2_id` references `users`
 * Provides the association between two people as friends
-* unique index on `sender_id` and `receiver_id`
+* unique index on `friend1_id` and `friend2_id`
 
 ## **`friend requests`**
+|  Column Name  | Data Type |             Details            |
+|:-------------:|:---------:|:------------------------------:|
+|      `id`     |  integer  | not null, primary key, indexed |
+|  `sender_id`  |  integer  |      not null, foreign key     |
+| `receiver_id` |  integer  |      not null, foreign key     |
+
+* `sender_id` and `receiver_id` references `users`
+* unique index on `sender_id` and `receiver_id`
