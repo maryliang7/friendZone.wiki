@@ -8,7 +8,7 @@ friendZone is a Facebook clone, a social media site that allows users to connect
 * Users are able to create their own profile and login to their account
 * Demo login provided for quick access of website features 
 
-## 3. Profiles (2.5 days)
+## 3. Profiles (2 days)
 * Users will have their own profiles where they can view their posts and information
 * Friends will be able to view their friend's profiles
 * Friends are able to comment and post on each other's profile(wall)
@@ -21,7 +21,7 @@ friendZone is a Facebook clone, a social media site that allows users to connect
 * Users are able to post photos or comments on their friend's wall
 * Posts are made public to any friend viewing the profile
 
-## 6. News Feed (2.5 days)
+## 6. News Feed (2 days)
 * Users have a newsfeed that shows posts and content made by people on their friend's list
 * Users can comment and like posts from news feed
 * News feed can be ordered by popularity of post or chronological order
