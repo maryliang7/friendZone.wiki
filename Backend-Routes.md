@@ -6,6 +6,7 @@
 * `GET /api/users` - returns user information for User Search
 * `GET /api/users/:id` - returns a users profile page
 * `POST /api/users` - sign up
+* `PATCH /api/users` - edit user profile
 
 ### **`session`**
 * `POST /api/session` - log in
